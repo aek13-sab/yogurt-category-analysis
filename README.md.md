@@ -39,19 +39,15 @@ Using DuckDB and SQL, I analyzed transaction-level, product, and household data 
 
 
 
-**### Shopper Insights**
+### Shopper Insights
+
+![Shopper Insights](power%20bi/dashboard%20screenshots/02%20shopper%20insights.png)
 
 
 
-**!\[Shopper Insights](power%20bi/dashboard%20screenshots/02%20shopper%20insights.png)**
+### Promotional & Weekly Trends
 
-
-
-**### Promotional \& Weekly Trends**
-
-
-
-**!\[Promotional \& Weekly Trends](power%20bi/dashboard%20screenshots/03%20promotional%20weekly%20trends.png)**
+![Promotional and Weekly Trends](power%20bi/dashboard%20screenshots/03%20promotional%20weekly%20trends.png)
 
 
 

@@ -35,20 +35,15 @@ Using DuckDB and SQL, I analyzed transaction-level, product, and household data 
 
 ### Category Performance
 
-![Category Performance](power%20bi/dashboard%20screenshots/01%20category%20performance.png)
-
-
+![Category Performance](01%20category%20performance.png)
 
 ### Shopper Insights
 
-![Shopper Insights](power%20bi/dashboard%20screenshots/02%20shopper%20insights.png)
-
-
+![Shopper Insights](02%20shopper%20insights.png)
 
 ### Promotional & Weekly Trends
 
-![Promotional and Weekly Trends](power%20bi/dashboard%20screenshots/03%20promotional%20weekly%20trends.png)
-
+![Promotional and Weekly Trends](03%20promotional%20weekly%20trends.png)
 
 
 The Power BI dashboard is organized into three sections:

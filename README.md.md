@@ -33,11 +33,9 @@ Using DuckDB and SQL, I analyzed transaction-level, product, and household data 
 
 #### **Dashboard**
 
-**### Category Performance**
+### Category Performance
 
-
-
-**!\[Category Performance](power%20bi/dashboard%20screenshots/01%20category%20performance.png)**
+![Category Performance](power%20bi/dashboard%20screenshots/01%20category%20performance.png)
 
 
 

@@ -1,0 +1,3 @@
+BRAND,transaction_lines,discounted_lines,percent_discounted_lines,retail_discount_lines,coupon_discount_lines,coupon_match_lines,retail_discount_amount,coupon_discount_amount,coupon_match_discount_amount
+National,29910,27749,92.8,27702,707,370,13651.72,602.64,164.95
+Private,16536,3556,21.5,3555,2,0,769.47,5.0,-0.0

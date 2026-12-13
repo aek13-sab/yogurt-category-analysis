@@ -1,0 +1,13 @@
+
+# DuckDB database and application
+database/
+*.duckdb
+*.duckdb.wal
+duckdb.exe
+
+# Raw dataset
+data/raw/
+
+# Temporary files
+*.tmp
+*.log
